@@ -4,19 +4,11 @@ using UnityEngine;
 
 public class LavaRising : MonoBehaviour
 {
-    public float riseSpeed = 2;
-
-    void Start()
+    public float riseSpeed = 5;
+    
+    private void Update()
     {
-        StartCoroutine("LavaRise");
-    }
-
-    public IEnumerator LavaRise()
-    {
-        yield return new WaitForSeconds(0.1f);
-        transform.localScale += new Vector3(0, 0.2f, 0);
-
-        StartCoroutine("LavaRise");
+        transform.localScale += new Vector3(0, riseSpeed * Time.deltaTime, 0);
     }
 }
 

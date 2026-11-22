@@ -286,15 +286,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 430934770}
-        m_TargetAssemblyTypeName: InstructionsButton, Assembly-CSharp
-        m_MethodName: Instructions
-        m_Mode: 1
+        m_TargetAssemblyTypeName: ButtonScript, Assembly-CSharp
+        m_MethodName: SceneButton
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Instructions
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &430934768
@@ -344,7 +344,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 430934765}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 23545936ddbf03140926966c63f59a82, type: 3}
+  m_Script: {fileID: 11500000, guid: cbe6639f2d0b3f74da05914ebdbc4fe2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &664273861
@@ -566,15 +566,15 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 736266712}
-        m_TargetAssemblyTypeName: PlayButton, Assembly-CSharp
-        m_MethodName: Maps
-        m_Mode: 1
+        m_TargetAssemblyTypeName: ButtonScript, Assembly-CSharp
+        m_MethodName: SceneButton
+        m_Mode: 5
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: 
+          m_StringArgument: Maps
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &736266710
@@ -624,7 +624,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 736266707}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8d81ae3679202be44a829b08cb7fd2eb, type: 3}
+  m_Script: {fileID: 11500000, guid: cbe6639f2d0b3f74da05914ebdbc4fe2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
 --- !u!1 &790632784
