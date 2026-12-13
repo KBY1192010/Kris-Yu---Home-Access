@@ -1,5 +1,3 @@
-using System.Collections;
-using System.Collections.Generic;
 using UnityEngine;
 
 public class PauseMenu : MonoBehaviour
@@ -17,15 +15,24 @@ public class PauseMenu : MonoBehaviour
         {
             if (PauseCanvas.activeSelf)
             {
-                Time.timeScale = 1f;
-                PauseCanvas.SetActive(false);
+                Unpause();
             }
-
             else
             {
-                Time.timeScale = 0f;
-                PauseCanvas.SetActive(true);
+                Pause();
             }
         }
+    }
+
+    public void Pause()
+    {
+        PauseCanvas.SetActive(true);
+        Time.timeScale = 0f;
+    }
+
+    public void Unpause()
+    {
+        PauseCanvas.SetActive(false);
+        Time.timeScale = 1f;
     }
 }
